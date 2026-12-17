@@ -1,0 +1,7 @@
+# Apache (большинство shared-хостингов): своя страница 404
+ErrorDocument 404 /404.html
+Options -Indexes
+
+# служебные папки, если их случайно загрузили, отдают 404
+RedirectMatch 404 ^/(admin|tools|templates|content)(/|$)
+RedirectMatch 404 \.(py|json|md)$
