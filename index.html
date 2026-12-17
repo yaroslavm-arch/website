@@ -1,122 +1,121 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Конструктор кейсов — YARZ.PROD</title>
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="builder.css">
+{{> head}}
 </head>
-<body>
-<aside class="side">
-  <a class="side__logo" href="../index.html"><img src="../assets/img/logo-dark.svg" width="110" height="23" alt="yarz.prod"></a>
-  <p class="side__caption">Конструктор кейсов</p>
-  <button class="btn btn--dark" type="button" data-new>+ Новый кейс</button>
-  <ul class="side__list" data-list></ul>
-  <div class="side__mode" data-mode></div>
-</aside>
+<body class="page page--home">
+<div class="page-curtain" aria-hidden="true"></div>
+{{> header}}
 
-<main class="main">
-  <div class="topbar">
-    <div>
-      <h1 data-heading>Новый кейс</h1>
-      <p class="muted" data-status></p>
+<main>
+  <section class="hero">
+    <div class="container hero__inner">
+      <ul class="hero__tags" data-stagger>
+        <li>Системы онлайн-продаж</li>
+        <li>Telegram-боты/Mini Apps</li>
+        <li>Брендинг</li>
+      </ul>
+      <h1 class="hero__title" data-split>Создаём digital решения для развития бизнеса</h1>
+      <p class="hero__lead reveal">Системы онлайн-продаж, брендинг и разработка Telegram-ботов и Mini Apps.</p>
+      <a class="btn btn--dark hero__btn reveal" href="#contacts">Записаться на консультацию</a>
     </div>
-    <div class="topbar__actions">
-      <a class="btn" data-open target="_blank" rel="noopener" hidden>Открыть страницу</a>
-      <button class="btn" type="button" data-download>Скачать JSON</button>
-      <button class="btn btn--danger" type="button" data-delete hidden>Удалить</button>
-      <button class="btn btn--dark" type="button" data-save>Сохранить и собрать</button>
+    <div class="container">
+      <div class="devices hero__devices" data-parallax-group>
+        <picture><source media="(max-width: 767px)" srcset="assets/img/hero-ellipse-mobile.svg"><img class="devices__glow" src="assets/img/hero-ellipse.svg" alt="" aria-hidden="true"></picture>
+        <img class="devices__laptop" src="assets/img/hero-laptop.png" width="1761" height="1075" alt="Интернет-магазин на ноутбуке" fetchpriority="high">
+        <img class="devices__phone" src="assets/img/hero-phone.png" width="450" height="920" alt="Мобильная версия интернет-магазина" fetchpriority="high">
+      </div>
     </div>
-  </div>
+  </section>
 
-  <form class="form" data-form autocomplete="off" onsubmit="return false">
-    <section class="card">
-      <h2><span>1</span>Основное</h2>
-      <div class="grid">
-        <label>Название кейса<input data-f="name" placeholder="Например: NORDSHOP" required></label>
-        <label>Адрес страницы (slug)<input data-f="slug" placeholder="nordshop" pattern="[a-z0-9\-]+" required><small>Страница будет: /cases/<b data-slug-preview>slug</b>.html</small></label>
-        <label>Порядок на главной<input data-f="order" type="number" step="1" value="10"></label>
-        <label class="check"><input data-f="published" type="checkbox" checked> Опубликован</label>
-        <label class="check"><input data-f="hasPage" type="checkbox" checked> Есть отдельная страница</label>
-        <label data-external>Внешняя ссылка (Behance и т.п.)<input data-f="externalUrl" type="url" placeholder="https://www.behance.net/gallery/..."><small>Работает, когда нет отдельной страницы: карточка откроет ссылку в новой вкладке</small></label>
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title reveal">Чем занимается YARZ.PROD?</h2>
+      <div class="services">
+        <article class="svc reveal">
+          <h3 class="svc__title">YARZ.PROD —<br>digital агентство</h3>
+          <p class="svc__text">Специализируемся на разработке систем онлайн-продаж, брендинге и telegram-разработке</p>
+          <div class="svc__logo-box"><span class="logo logo--big" aria-label="yarz.prod">yarz<i>.</i>prod</span></div>
+        </article>
+        <article class="svc reveal">
+          <h3 class="svc__title">Онлайн-продажи</h3>
+          <p class="svc__text">Интернет-магазины и сайты с каталогом товаров, корзиной и оформлением заказов.</p>
+          <div class="layer layer--crop" style="left:51.13cqw;top:7.56cqw;width:62.34cqw;height:46.47cqw"><img src="assets/img/laptop-shop.png" alt="" loading="lazy" style="left:-5.87%;top:-7.88%;width:114.63%;height:115.35%"></div>
+        </article>
+        <article class="svc reveal">
+          <h3 class="svc__title">Брендинг</h3>
+          <p class="svc__text">Логотипы, фирменный стиль и визуальные материалы компании.</p>
+          <div class="layer layer--crop" style="left:53.15cqw;top:8.94cqw;width:59.19cqw;height:49.37cqw"><img src="assets/img/branding-card.png" alt="" loading="lazy" style="left:-26.71%;top:-21.61%;width:151.58%;height:136.28%"></div>
+        </article>
+        <article class="svc reveal">
+          <h3 class="svc__title">Telegram-разработка</h3>
+          <p class="svc__text svc__text--narrow">Боты и Mini Apps для заказов, заявок и взаимодействия с клиентами.</p>
+          <div class="layer layer--crop" style="left:75.97cqw;top:6.18cqw;width:31.19cqw;height:45.82cqw"><img src="assets/img/tg-phones.png" alt="" loading="lazy" style="left:-113.77%;top:-9.78%;width:229.94%;height:117.39%"></div>
+          <div class="layer layer--crop" style="left:61.44cqw;top:14.28cqw;width:29.19cqw;height:43.07cqw;rotate:0.24deg"><img src="assets/img/tg-phones.png" alt="" loading="lazy" style="left:-15.05%;top:-8.86%;width:228.12%;height:115.97%"></div>
+        </article>
       </div>
-      <label>SEO-описание<textarea data-f="seoDescription" rows="2" placeholder="Коротко о проекте для поисковиков"></textarea></label>
-    </section>
+    </div>
+  </section>
 
-    <section class="card">
-      <h2><span>2</span>Карточка на главной</h2>
-      <div class="grid">
-        <label>Заголовок на карточке<input data-f="card.title"></label>
-        <label>Подзаголовок на карточке<input data-f="card.subtitle"></label>
-        <label>Фон (цвет или градиент)<input data-f="card.background" placeholder="#15171a или linear-gradient(...)"></label>
-        <label>Цвет заголовка<span class="color"><input type="color" data-color-for="card.titleColor"><input data-f="card.titleColor"></span></label>
-        <label>Цвет подзаголовка<span class="color"><input type="color" data-color-for="card.subtitleColor"><input data-f="card.subtitleColor"></span></label>
-        <label>Подпись под карточкой — заголовок<input data-f="card.captionTitle"></label>
-        <label>Подпись под карточкой — текст<input data-f="card.captionText"></label>
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head reveal">
+        <h2 class="section__title">Что мы можем создать для вашего бизнеса</h2>
+        <p class="section__lead">Мы предлагаем три направления работы, которые можно использовать отдельно или объединять в рамках одного проекта.</p>
       </div>
-      <div class="presets">Быстрые фоны:
-        <button type="button" data-bg="linear-gradient(180deg, #15171a 0%, #292d33 100%)" style="background:linear-gradient(180deg,#15171a,#292d33)"></button>
-        <button type="button" data-bg="#200d10" style="background:#200d10"></button>
-        <button type="button" data-bg="#ffd32a" style="background:#ffd32a"></button>
-        <button type="button" data-bg="#ffffff" style="background:#fff"></button>
-        <button type="button" data-bg="#1f3a5f" style="background:#1f3a5f"></button>
+      <div class="offers">
+        <article class="offer offer--branding reveal">
+          <h3 class="offer__title">Брендинг и дизайн</h3>
+          <p class="offer__text">Логотип, фирменный стиль и визуальные материалы</p>
+          <a class="btn btn--dark btn--sm offer__btn" href="{{tg}}" target="_blank" rel="noopener">Написать для расчёта</a>
+          <div class="layer layer--crop" style="left:51.81cqw;top:27.43cqw;width:67.05cqw;height:56cqw"><img src="assets/img/branding-card.png" alt="" loading="lazy" style="left:-26.71%;top:-21.61%;width:151.58%;height:136.28%"></div>
+        </article>
+        <article class="offer offer--dark offer--shop reveal">
+          <h3 class="offer__title">Разработка интернет-магазинов</h3>
+          <p class="offer__text">Интернет-магазин для онлайн продаж под ваш бизнес</p>
+          <p class="offer__price">от 30 000 ₽</p>
+          <a class="btn btn--light btn--sm offer__btn" href="{{tg}}" target="_blank" rel="noopener">Написать нам</a>
+          <div class="layer layer--crop" style="left:38.6cqw;top:26.58cqw;width:72.43cqw;height:53.99cqw"><img src="assets/img/laptop-shop.png" alt="" loading="lazy" style="left:-5.87%;top:-7.88%;width:114.63%;height:115.35%"></div>
+        </article>
+        <article class="offer offer--tg reveal">
+          <h3 class="offer__title">Telegram-разработка</h3>
+          <p class="offer__text">Telegram боты и Mini Apps для бизнеса</p>
+          <p class="offer__price">от 15 000 ₽</p>
+          <a class="btn btn--dark btn--sm offer__btn" href="{{tg}}" target="_blank" rel="noopener">Написать нам</a>
+          <div class="layer layer--crop" style="left:58.89cqw;top:28.67cqw;width:44.45cqw;height:65.3cqw"><img src="assets/img/tg-phones.png" alt="" loading="lazy" style="left:-113.77%;top:-9.78%;width:229.94%;height:117.39%"></div>
+          <div class="layer layer--crop" style="left:38.18cqw;top:40.22cqw;width:41.6cqw;height:61.38cqw;rotate:0.24deg"><img src="assets/img/tg-phones.png" alt="" loading="lazy" style="left:-15.05%;top:-8.86%;width:228.12%;height:115.97%"></div>
+        </article>
       </div>
-      <div data-stage="card"></div>
-    </section>
+    </div>
+  </section>
 
-    <section class="card" data-page-only>
-      <h2><span>3</span>Первый экран</h2>
-      <label>Заголовок<input data-f="hero.title" placeholder="NORDSHOP — интернет-магазин ..."></label>
-      <label>Описание<textarea data-f="hero.description" rows="2"></textarea></label>
-      <label class="narrow">Макс. ширина заголовка, px<input data-f="hero.titleWidth" type="number" value="1154"></label>
-      <div class="sub">Характеристики</div>
-      <div data-meta></div>
-      <button type="button" class="btn btn--ghost" data-add-meta>+ Строка</button>
-    </section>
-
-    <section class="card" data-page-only>
-      <h2><span>4</span>Проект</h2>
-      <div class="grid">
-        <label>Выделенное начало<input data-f="about.lead" placeholder="NORDSHOP"></label>
-        <label>Продолжение текста<textarea data-f="about.text" rows="3" placeholder=" — концепция интернет-магазина ..."></textarea></label>
+  <section class="section" id="cases">
+    <div class="container">
+      <h2 class="section__title reveal">Наши кейсы</h2>
+    </div>
+    <div class="cases-wrap">
+      <div class="cases" data-cases>
+{{cases}}
       </div>
-      <div class="sub">Композиция устройств (ноутбук + телефон)</div>
-      <div data-stage="devices"></div>
-    </section>
+      <div class="cases__dots" data-cases-dots aria-hidden="true"></div>
+    </div>
+  </section>
 
-    <section class="card" data-page-only>
-      <h2><span>5</span>Задача</h2>
-      <label>Текст<textarea data-f="task.text" rows="3"></textarea></label>
-      <div class="sub">Панель со скриншотами — десктоп</div>
-      <div data-stage="task.panel"></div>
-      <div class="sub">Панель — мобильная версия <small>(если пусто, на телефоне покажется десктопная)</small></div>
-      <div data-stage="task.panel.mobile"></div>
-    </section>
+  <section class="section" id="steps">
+    <div class="container">
+      <h2 class="section__title reveal">Этапы работы с нами</h2>
+      <ol class="steps">
+        <li class="step reveal"><h3 class="step__title">Обсуждение проекта</h3><p class="step__text">Обсуждаем задачу, цели и требования.</p><span class="step__num">1</span></li>
+        <li class="step reveal"><h3 class="step__title">Подготовка предложения</h3><p class="step__text">Согласовываем состав работ, сроки и стоимость.</p><span class="step__num">2</span></li>
+        <li class="step reveal"><h3 class="step__title">Дизайн и разработка</h3><p class="step__text">Проектируем, создаём и проверяем продукт.</p><span class="step__num">3</span></li>
+        <li class="step reveal"><h3 class="step__title">Запуск и поддержка</h3><p class="step__text">Запускаем проект, передаём доступы и сопровождаем в течение месяца</p><span class="step__num">4</span></li>
+      </ol>
+    </div>
+  </section>
 
-    <section class="card" data-page-only>
-      <h2><span>6</span>Что сделали</h2>
-      <div data-solution></div>
-      <button type="button" class="btn btn--ghost" data-add-solution>+ Пункт</button>
-    </section>
-
-    <section class="card" data-page-only>
-      <h2><span>7</span>Результат</h2>
-      <label>Текст<textarea data-f="result.text" rows="3"></textarea></label>
-      <div class="sub">Панель со скриншотами — десктоп</div>
-      <div data-stage="result.panel"></div>
-      <div class="sub">Панель — мобильная версия</div>
-      <div data-stage="result.panel.mobile"></div>
-    </section>
-  </form>
+{{> cta}}
 </main>
 
-<div class="toast" data-toast role="status" aria-live="polite"></div>
-<input type="file" accept="image/*" multiple hidden data-file>
-<script src="builder.js"></script>
+{{> footer}}
 </body>
 </html>

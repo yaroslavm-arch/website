@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+{{> head}}
+</head>
+<body class="page page--case">
+<div class="page-curtain" aria-hidden="true"></div>
+{{> header}}
+
+<main>
+  <section class="case-hero">
+    <div class="container case-hero__inner">
+      <h1 class="case-hero__title" data-split style="max-width:{{titleWidth}}px">{{heroTitle}}</h1>
+      <p class="case-hero__lead reveal">{{heroDescription}}</p>
+      <ul class="case-hero__meta reveal">
+{{meta}}
+      </ul>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <div class="container">
+      <div class="case-row reveal">
+        <div class="case-label"><p>О проекте</p><h2>Проект</h2></div>
+        <p class="case-row__text case-row__text--about"><b>{{aboutLead}}</b>{{aboutText}}</p>
+      </div>
+      <div class="case-devices">
+{{devices}}
+      </div>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <div class="container">
+      <div class="case-row reveal">
+        <div class="case-label"><p>О задаче</p><h2>Задача</h2></div>
+        <p class="case-row__text">{{taskText}}</p>
+      </div>
+{{taskPanel}}
+    </div>
+  </section>
+
+  <section class="case-block">
+    <div class="container case-solution">
+      <div class="case-label reveal"><p>Решение</p><h2>Что сделали</h2></div>
+      <ol class="solution-list" data-stagger>
+{{solution}}
+      </ol>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <div class="container">
+      <div class="case-row reveal">
+        <div class="case-label"><p>О результате</p><h2>Результат</h2></div>
+        <p class="case-row__text case-row__text--wide">{{resultText}}</p>
+      </div>
+{{resultPanel}}
+    </div>
+  </section>
+
+
+{{> cta}}
+</main>
+
+{{> footer}}
+</body>
+</html>
