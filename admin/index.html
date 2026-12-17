@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Конструктор кейсов — YARZ.PROD</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="builder.css">
+</head>
+<body>
+<aside class="side">
+  <a class="side__logo" href="../index.html"><img src="../assets/img/logo-dark.svg" width="110" height="23" alt="yarz.prod"></a>
+  <p class="side__caption">Конструктор кейсов</p>
+  <button class="btn btn--dark" type="button" data-new>+ Новый кейс</button>
+  <ul class="side__list" data-list></ul>
+  <div class="side__mode" data-mode></div>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <div>
+      <h1 data-heading>Новый кейс</h1>
+      <p class="muted" data-status></p>
+    </div>
+    <div class="topbar__actions">
+      <a class="btn" data-open target="_blank" rel="noopener" hidden>Открыть страницу</a>
+      <button class="btn" type="button" data-download>Скачать JSON</button>
+      <button class="btn btn--danger" type="button" data-delete hidden>Удалить</button>
+      <button class="btn btn--dark" type="button" data-save>Сохранить и собрать</button>
+    </div>
+  </div>
+
+  <form class="form" data-form autocomplete="off" onsubmit="return false">
+    <section class="card">
+      <h2><span>1</span>Основное</h2>
+      <div class="grid">
+        <label>Название кейса<input data-f="name" placeholder="Например: NORDSHOP" required></label>
+        <label>Адрес страницы (slug)<input data-f="slug" placeholder="nordshop" pattern="[a-z0-9\-]+" required><small>Страница будет: /cases/<b data-slug-preview>slug</b>.html</small></label>
+        <label>Порядок на главной<input data-f="order" type="number" step="1" value="10"></label>
+        <label class="check"><input data-f="published" type="checkbox" checked> Опубликован</label>
+        <label class="check"><input data-f="hasPage" type="checkbox" checked> Есть отдельная страница</label>
+        <label data-external>Внешняя ссылка (Behance и т.п.)<input data-f="externalUrl" type="url" placeholder="https://www.behance.net/gallery/..."><small>Работает, когда нет отдельной страницы: карточка откроет ссылку в новой вкладке</small></label>
+      </div>
+      <label>SEO-описание<textarea data-f="seoDescription" rows="2" placeholder="Коротко о проекте для поисковиков"></textarea></label>
+    </section>
+
+    <section class="card">
+      <h2><span>2</span>Карточка на главной</h2>
+      <div class="grid">
+        <label>Заголовок на карточке<input data-f="card.title"></label>
+        <label>Подзаголовок на карточке<input data-f="card.subtitle"></label>
+        <label>Фон (цвет или градиент)<input data-f="card.background" placeholder="#15171a или linear-gradient(...)"></label>
+        <label>Цвет заголовка<span class="color"><input type="color" data-color-for="card.titleColor"><input data-f="card.titleColor"></span></label>
+        <label>Цвет подзаголовка<span class="color"><input type="color" data-color-for="card.subtitleColor"><input data-f="card.subtitleColor"></span></label>
+        <label>Подпись под карточкой — заголовок<input data-f="card.captionTitle"></label>
+        <label>Подпись под карточкой — текст<input data-f="card.captionText"></label>
+      </div>
+      <div class="presets">Быстрые фоны:
+        <button type="button" data-bg="linear-gradient(180deg, #15171a 0%, #292d33 100%)" style="background:linear-gradient(180deg,#15171a,#292d33)"></button>
+        <button type="button" data-bg="#200d10" style="background:#200d10"></button>
+        <button type="button" data-bg="#ffd32a" style="background:#ffd32a"></button>
+        <button type="button" data-bg="#ffffff" style="background:#fff"></button>
+        <button type="button" data-bg="#1f3a5f" style="background:#1f3a5f"></button>
+      </div>
+      <div data-stage="card"></div>
+    </section>
+
+    <section class="card" data-page-only>
+      <h2><span>3</span>Первый экран</h2>
+      <label>Заголовок<input data-f="hero.title" placeholder="NORDSHOP — интернет-магазин ..."></label>
+      <label>Описание<textarea data-f="hero.description" rows="2"></textarea></label>
+      <label class="narrow">Макс. ширина заголовка, px<input data-f="hero.titleWidth" type="number" value="1154"></label>
+      <div class="sub">Характеристики</div>
+      <div data-meta></div>
+      <button type="button" class="btn btn--ghost" data-add-meta>+ Строка</button>
+    </section>
+
+    <section class="card" data-page-only>
+      <h2><span>4</span>Проект</h2>
+      <div class="grid">
+        <label>Выделенное начало<input data-f="about.lead" placeholder="NORDSHOP"></label>
+        <label>Продолжение текста<textarea data-f="about.text" rows="3" placeholder=" — концепция интернет-магазина ..."></textarea></label>
+      </div>
+      <div class="sub">Композиция устройств (ноутбук + телефон)</div>
+      <div data-stage="devices"></div>
+    </section>
+
+    <section class="card" data-page-only>
+      <h2><span>5</span>Задача</h2>
+      <label>Текст<textarea data-f="task.text" rows="3"></textarea></label>
+      <div class="sub">Панель со скриншотами — десктоп</div>
+      <div data-stage="task.panel"></div>
+      <div class="sub">Панель — мобильная версия <small>(если пусто, на телефоне покажется десктопная)</small></div>
+      <div data-stage="task.panel.mobile"></div>
+    </section>
+
+    <section class="card" data-page-only>
+      <h2><span>6</span>Что сделали</h2>
+      <div data-solution></div>
+      <button type="button" class="btn btn--ghost" data-add-solution>+ Пункт</button>
+    </section>
+
+    <section class="card" data-page-only>
+      <h2><span>7</span>Результат</h2>
+      <label>Текст<textarea data-f="result.text" rows="3"></textarea></label>
+      <div class="sub">Панель со скриншотами — десктоп</div>
+      <div data-stage="result.panel"></div>
+      <div class="sub">Панель — мобильная версия</div>
+      <div data-stage="result.panel.mobile"></div>
+    </section>
+  </form>
+</main>
+
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<input type="file" accept="image/*" multiple hidden data-file>
+<script src="builder.js"></script>
+</body>
+</html>
