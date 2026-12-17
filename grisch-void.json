@@ -1,0 +1,86 @@
+{
+  "slug": "grisch-void",
+  "order": 1,
+  "published": true,
+  "hasPage": true,
+  "name": "GRISCH VOID",
+  "seoDescription": "GRISCH VOID — интернет-магазин бренда одежды от YARZ.PROD.",
+  "card": {
+    "title": "GRISCH VOID",
+    "subtitle": "Интернет-магазин для бренда одежды",
+    "background": "linear-gradient(180deg, #15171a 0%, #292d33 100%)",
+    "titleColor": "#ffffff",
+    "subtitleColor": "#777a76",
+    "captionTitle": "GRISCH VOID",
+    "captionText": "Интернет-магазин для бренда одежды",
+    "layers": [
+      { "src": "assets/img/hero-laptop.png", "x": 3.81, "y": 45.34, "w": 92.25 },
+      { "src": "assets/img/hero-phone.png", "x": 63.76, "y": 37.33, "w": 32.43 }
+    ]
+  },
+  "hero": {
+    "title": "GRISCH VOID — интернет-магазин бренда одежды",
+    "titleWidth": 1332,
+    "description": "Интернет-магазин для продажи одежды: упор на визуальную подачу ассортимента и комфортую покупку без лишних действий.",
+    "meta": [
+      { "label": "Тип проекта:", "value": "Интернет-магазин" },
+      { "label": "Направление:", "value": "Одежда и акссесуары" },
+      { "label": "Формат:", "value": "Демонстрационный проект" }
+    ]
+  },
+  "devices": {
+    "ratio": 61.16,
+    "layers": [
+      { "src": "assets/img/hero-laptop.png", "x": 14.92, "y": 5.22, "w": 85.09 },
+      { "src": "assets/img/hero-phone.png", "x": 0, "y": 0, "w": 29.91 }
+    ]
+  },
+  "about": {
+    "lead": "GRISCH VOID",
+    "text": " — концепция интернет-магазина бренда одежды. Проект охватывает путь покупателя: от знакомства с коллекцией до выбора вещи и оформления заказа."
+  },
+  "task": {
+    "text": "Создать удобный интернет-магазин для продажи одежды, где покупатель быстро находит нужные категории, изучает товары и оформляет покупку без лишних действий.",
+    "panel": {
+      "ratio": 43.94,
+      "layers": [
+        { "src": "assets/img/cases/grisch-void/task-1.png", "x": 11, "y": 10.71, "w": 43.33, "r": 10 },
+        { "src": "assets/img/cases/grisch-void/task-2.png", "x": 43.24, "y": 3.88, "w": 45.81, "r": 10 }
+      ],
+      "mobile": {
+        "ratio": 107.48,
+        "layers": [
+          { "src": "assets/img/cases/grisch-void/task-2.png", "x": 32.5, "y": 4.52, "w": 79.96, "r": 4 },
+          { "src": "assets/img/cases/grisch-void/task-1.png", "x": -3.05, "y": 50.43, "w": 75.63, "r": 4 }
+        ]
+      }
+    }
+  },
+  "solution": [
+    "Выстроили структуру магазина для быстрого поиска товаров",
+    "Добавили фильтры и разделы для удобного выбора одежды",
+    "Собрали в карточке товара всё для решения о покупке",
+    "Добавили избранное и быстрое добавление в корзину",
+    "Продумали оформление заказа с доставкой и оплатой"
+  ],
+  "result": {
+    "text": "Получилась целостная концепция интернет-магазина с понятной структурой и удобными сценариями покупки. Пользователь может быстро изучить ассортимент, выбрать подходящую вещь и оформить заказ, а магазин — понятно рассказать об условиях и ценностях бренда.",
+    "panel": {
+      "ratio": 43.86,
+      "layers": [
+        { "src": "assets/img/cases/grisch-void/result-2.png", "x": 28.24, "y": 9.78, "w": 19.24, "r": 25 },
+        { "src": "assets/img/cases/grisch-void/result-3.png", "x": 48.38, "y": 7.94, "w": 20.09, "r": 25 },
+        { "src": "assets/img/cases/grisch-void/result-1.png", "x": 8.92, "y": 11.56, "w": 18.42, "r": 25 },
+        { "src": "assets/img/cases/grisch-void/result-4.png", "x": 69.36, "y": 4.3, "w": 21.76, "r": 25 }
+      ],
+      "mobile": {
+        "ratio": 78.39,
+        "layers": [
+          { "src": "assets/img/cases/grisch-void/result-2.png", "x": -1.94, "y": 11.91, "w": 32.22, "r": 8 },
+          { "src": "assets/img/cases/grisch-void/result-3.png", "x": 69.61, "y": 11.91, "w": 32.22, "r": 8 },
+          { "src": "assets/img/cases/grisch-void/result-4.png", "x": 32.49, "y": 8.86, "w": 34.9, "r": 8 }
+        ]
+      }
+    }
+  }
+}

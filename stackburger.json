@@ -1,0 +1,22 @@
+{
+  "slug": "stackburger",
+  "order": 3,
+  "published": true,
+  "hasPage": false,
+  "externalUrl": "https://www.behance.net/gallery/259956195/firmennyj-stil-dlja-brenda-stekburger",
+  "name": "СТЭКБУРГЕР",
+  "seoDescription": "СТЭКБУРГЕР — фирменный стиль для food-бренда.",
+  "card": {
+    "title": "СТЭКБУРГЕР",
+    "subtitle": "Фирменный стиль для food-бренда",
+    "background": "#ffd32a",
+    "titleColor": "#762f36",
+    "subtitleColor": "#762f36",
+    "captionTitle": "СТЭКБУРГЕР",
+    "captionText": "Фирменный стиль для food-бренда",
+    "layers": [
+      { "src": "assets/img/stack-icon.svg", "x": 9.14, "y": 67.63, "w": 18.96 },
+      { "src": "assets/img/stack-word.svg", "x": 31.49, "y": 67.62, "w": 59.42 }
+    ]
+  }
+}

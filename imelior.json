@@ -1,0 +1,86 @@
+{
+  "slug": "imelior",
+  "order": 2,
+  "published": true,
+  "hasPage": true,
+  "name": "IMELIOR",
+  "seoDescription": "IMELIOR — концепция интернет-магазина техники Apple от YARZ.PROD.",
+  "card": {
+    "title": "imelior",
+    "subtitle": "Интернет-магазин для продажи техники",
+    "background": "#200d10",
+    "titleColor": "#ffffff",
+    "subtitleColor": "#9c888b",
+    "captionTitle": "iMelior",
+    "captionText": "Интернет-магазин для продажи техники",
+    "layers": [
+      { "src": "assets/img/imelior-bg.png", "x": 0, "y": 0, "w": 100, "h": 100, "crop": { "left": -77.52, "top": -43.24, "width": 515.93, "height": 143.24 } },
+      { "src": "assets/img/imelior-laptop.png", "x": 4.23, "y": 48.19, "w": 86.29 },
+      { "src": "assets/img/imelior-phone.png", "x": 64.56, "y": 40.76, "w": 31.2 }
+    ]
+  },
+  "hero": {
+    "title": "IMELIOR — интернет-магазин техники Apple",
+    "description": "Концепция интернет-магазина электроники с продуманной структурой каталога, удобным выбором товаров и акцентом на комфортную покупку.",
+    "meta": [
+      { "label": "Тип проекта:", "value": "Интернет-магазин" },
+      { "label": "Направление:", "value": "Электроника и техника" },
+      { "label": "Формат:", "value": "Демонстрационный проект" }
+    ]
+  },
+  "devices": {
+    "ratio": 61.16,
+    "layers": [
+      { "src": "assets/img/imelior-laptop.png", "x": 17.29, "y": 6.74, "w": 82.72 },
+      { "src": "assets/img/imelior-phone.png", "x": 0, "y": 0, "w": 29.91 }
+    ]
+  },
+  "about": {
+    "lead": "IMELIOR",
+    "text": " — концепция интернет-магазина техники Apple. Проект охватывает полный путь покупателя: от знакомства с ассортиментом до выбора устройства и изучения условий покупки."
+  },
+  "task": {
+    "text": "Разработать полноценную платформу для продажи техники Apple, объединив каталог товаров, информацию о продукции и полезные сервисы в одном удобном пространстве.",
+    "panel": {
+      "ratio": 43.94,
+      "layers": [
+        { "src": "assets/img/cases/imelior/task-2.png", "x": 51.75, "y": 5.69, "w": 35.31, "r": 6 },
+        { "src": "assets/img/cases/imelior/task-1.png", "x": 12.94, "y": 2.75, "w": 40, "r": 6 }
+      ],
+      "mobile": {
+        "ratio": 107.48,
+        "layers": [
+          { "src": "assets/img/cases/imelior/task-1.png", "x": -7.76, "y": 6.65, "w": 68.7, "r": 2 },
+          { "src": "assets/img/cases/imelior/task-2.png", "x": 42.1, "y": 34.9, "w": 65.56, "r": 2 }
+        ]
+      }
+    }
+  },
+  "solution": [
+    "Продумали структуру и навигацию интернет-магазина",
+    "Собрали каталог, карточки товаров, корзину, оплату",
+    "Проработали дополнительные разделы: Trade-in, программа лояльности, доставка, гарантии и статьи",
+    "Настроили адаптивную вёрстку",
+    "Продумали пользовательские сценарии взаимодействия с магазином"
+  ],
+  "result": {
+    "text": "Создана целостная концепция интернет-магазина с развитой структурой, широким набором разделов и дополнительными возможностями для покупателей. Проект охватывает основные этапы выбора техники и знакомит пользователя со всеми ключевыми условиями покупки.",
+    "panel": {
+      "ratio": 43.86,
+      "layers": [
+        { "src": "assets/img/cases/imelior/result-4.png", "x": 69.74, "y": 6.3, "w": 17.97 },
+        { "src": "assets/img/cases/imelior/result-3.png", "x": 50.66, "y": 8.61, "w": 18.28 },
+        { "src": "assets/img/cases/imelior/result-2.png", "x": 31.44, "y": 10.98, "w": 18.34 },
+        { "src": "assets/img/cases/imelior/result-1.png", "x": 12.23, "y": 13.41, "w": 18.34, "r": 16 }
+      ],
+      "mobile": {
+        "ratio": 78.39,
+        "layers": [
+          { "src": "assets/img/cases/imelior/result-2.png", "x": 68.14, "y": 18.03, "w": 32.45 },
+          { "src": "assets/img/cases/imelior/result-4.png", "x": 33.66, "y": 11.08, "w": 32.09 },
+          { "src": "assets/img/cases/imelior/result-3.png", "x": -1.1, "y": 17.77, "w": 32.47 }
+        ]
+      }
+    }
+  }
+}
